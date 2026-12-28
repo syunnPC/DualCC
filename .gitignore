@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: Apache-2.0
+/build/
+/out/
+/lean/.lake/
+*.o
+*.obj
+*.a
+*.so
+*.exe
+*.dll
+*.d
+*.tmp
+*.tmp.*
+*.swp
+*~
+/compile_commands.json

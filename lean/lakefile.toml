@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+name = "dualcc"
+defaultTargets = ["DualProof", "verify"]
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "DualProof"
+roots = ["Machine", "MachineX64", "MachineA64", "Packet", "Control", "Effects", "ABI", "PlanProof", "Encoding", "DCC", "Cursor", "IR", "Wire", "WireRoundtrip", "LowerWire", "Lower", "Image", "SimX64", "SimA64", "Sequences", "Projection", "Local", "ProjectSame", "Cells", "CellAddr", "Bytes", "Copies", "Records", "Capture", "Restore", "JumpSim", "Unwind", "CursorMath", "CursorMem", "CursorExec", "CursorProof", "ScalarLayout", "CursorSim", "NativeEnv", "EnvCalc", "Environment", "OpenFlags", "Arithmetic", "ControlFlow", "Frames", "Expansion", "Normalize", "NormalizeSim", "EffectsMath", "Linkage", "CallTransfer", "Resume", "Lanes", "VectorLanes", "Marshal", "RegisterPlan", "ResultTransfer", "Returns", "ReturnSim", "ObjectReturn", "Enter", "Call", "CallEntry", "ByteRoute", "BankProof", "Prolog", "Syscall", "Exit", "Replay", "Liveness", "Templates", "Placement", "LayoutProof", "Relocation", "Startup", "Relation", "SiteSim", "ServiceSim", "Traces", "ProgramSim", "Push", "MultiFrameSim", "LinuxSim", "RuntimeMem", "RuntimeMemIR", "BigIntProof", "BigWords", "IEEE754", "RoundProof", "FloatPack", "FloatBounds", "FloatArithmetic", "FloatConvert", "FloatOps", "HelperBridge", "DecimalProof", "C11Model", "ABISpec", "StdlibMath", "IntegralMath", "Verify", "GrandTheorem"]
+
+[[lean_exe]]
+name = "verify"
+root = "VerifyMain"

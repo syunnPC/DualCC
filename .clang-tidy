@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+Checks: >
+  -*,
+  clang-diagnostic-*,
+  clang-analyzer-core.*,
+  clang-analyzer-deadcode.*,
+  clang-analyzer-unix.*,
+  clang-analyzer-security.ArrayBound,
+  bugprone-assert-side-effect,
+  bugprone-branch-clone,
+  bugprone-infinite-loop,
+  bugprone-macro-parentheses,
+  bugprone-macro-repeated-side-effects,
+  bugprone-misplaced-operator-in-strlen-in-alloc,
+  bugprone-multiple-statement-macro,
+  bugprone-sizeof-expression,
+  bugprone-suspicious-memset-usage,
+  bugprone-undefined-memory-manipulation,
+  misc-redundant-expression,
+  readability-braces-around-statements
+WarningsAsErrors: '*'
+HeaderFilterRegex: '(^|/)(include|src|stdlib|tests)/'
+FormatStyle: file

@@ -1,0 +1,5 @@
+; SPDX-License-Identifier: Apache-2.0
+LIBRARY custom.dll
+EXPORTS
+    CustomFunction @1
+    custom_data DATA
